@@ -21,4 +21,7 @@ stackup/fab notes, assembly drawing, README com checksum e evidências ERC/DRC/p
 Conferir outline, pin 1/rotação, polaridade, PowerPAD/pasta, designators BOM↔CPL,
 footprints reais e Gerber viewer independente. Gerar em build/, liberar cópia revisada
 em manufacturing/releases/ somente com aprovação humana explícita.
+O rascunho de `make fab` inclui `quote-bom.csv` e `quote-cpl-{front,back}.csv` para
+orçar SMT sem cobrar posições manuais, com rotações nativas KiCad ainda por conferir.
+[Comparação de custo](production-cost-review.md).
 Não há target automático de upload/pedido. Não inventar capacidade de fábrica.

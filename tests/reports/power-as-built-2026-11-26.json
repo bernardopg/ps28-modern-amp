@@ -1,0 +1,93 @@
+{
+  "model": "D-021, 10760 uF nominal, 6 selected corners",
+  "hardware_validated": false,
+  "cases": [
+    {
+      "mains_vac": 108.0,
+      "bulk_uf": 10760,
+      "load_a": 2.6,
+      "leakage_h_per_half": 0.0001,
+      "pvdd_max_v": 37.853,
+      "pvdd_min_v": 36.333,
+      "ripple_vpp": 1.52,
+      "diode_peak_steady_a": 14.149,
+      "half_winding_rms_a": 3.787,
+      "inrush_peak_a": 131.64,
+      "inrush_i2t_a2s_first_100ms": 30.45,
+      "within_pvdd_range": true
+    },
+    {
+      "mains_vac": 108.0,
+      "bulk_uf": 10760,
+      "load_a": 2.6,
+      "leakage_h_per_half": 0.001,
+      "pvdd_max_v": 35.255,
+      "pvdd_min_v": 34.043,
+      "ripple_vpp": 1.212,
+      "diode_peak_steady_a": 9.228,
+      "half_winding_rms_a": 3.045,
+      "inrush_peak_a": 57.32,
+      "inrush_i2t_a2s_first_100ms": 13.98,
+      "within_pvdd_range": true
+    },
+    {
+      "mains_vac": 126.6,
+      "bulk_uf": 10760,
+      "load_a": 3.9,
+      "leakage_h_per_half": 0.0001,
+      "pvdd_max_v": 44.056,
+      "pvdd_min_v": 41.842,
+      "ripple_vpp": 2.215,
+      "diode_peak_steady_a": 19.775,
+      "half_winding_rms_a": 5.486,
+      "inrush_peak_a": 154.91,
+      "inrush_i2t_a2s_first_100ms": 42.16,
+      "within_pvdd_range": true
+    },
+    {
+      "mains_vac": 126.6,
+      "bulk_uf": 10760,
+      "load_a": 3.9,
+      "leakage_h_per_half": 0.001,
+      "pvdd_max_v": 40.684,
+      "pvdd_min_v": 38.942,
+      "ripple_vpp": 1.742,
+      "diode_peak_steady_a": 13.0,
+      "half_winding_rms_a": 4.427,
+      "inrush_peak_a": 67.49,
+      "inrush_i2t_a2s_first_100ms": 19.36,
+      "within_pvdd_range": true
+    },
+    {
+      "mains_vac": 133.0,
+      "bulk_uf": 10760,
+      "load_a": 0.1,
+      "leakage_h_per_half": 0.0001,
+      "pvdd_max_v": 49.725,
+      "pvdd_min_v": 49.645,
+      "ripple_vpp": 0.08,
+      "diode_peak_steady_a": 1.392,
+      "half_winding_rms_a": 0.232,
+      "inrush_peak_a": 162.91,
+      "inrush_i2t_a2s_first_100ms": 46.63,
+      "within_pvdd_range": true
+    },
+    {
+      "mains_vac": 133.0,
+      "bulk_uf": 10760,
+      "load_a": 0.1,
+      "leakage_h_per_half": 0.001,
+      "pvdd_max_v": 49.054,
+      "pvdd_min_v": 48.985,
+      "ripple_vpp": 0.069,
+      "diode_peak_steady_a": 0.851,
+      "half_winding_rms_a": 0.181,
+      "inrush_peak_a": 70.99,
+      "inrush_i2t_a2s_first_100ms": 21.41,
+      "within_pvdd_range": true
+    }
+  ],
+  "model_sha256": "6f54c2e2fd3a828e8c7e5fd297eaf666b23bf2bfbfa43e3a6fb7d355d609424f",
+  "manufacturing_approved": false,
+  "scope": "Nominal capacitance from C14/C15/C301/C302; constant-current equivalent; generic diodes and swept transformer leakage, no ambient/ESR tolerance sweep or amplifier model."
+}

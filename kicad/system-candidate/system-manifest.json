@@ -3788,7 +3788,7 @@
       "lib_id": "Relay:G6K-2",
       "value": "G6K-2F DC12",
       "mpn": "G6K-2F DC12",
-      "footprint": "Relay_SMD:Relay_DPDT_Omron_G6K-2F",
+      "footprint": "PS28:Relay_DPDT_Omron_G6K-2F",
       "nets": {
         "1": "AUX_RAW",
         "8": "RELAY_DRV",

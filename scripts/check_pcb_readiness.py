@@ -85,7 +85,8 @@ def main():
     except (OSError, ValueError, KeyError, subprocess.CalledProcessError) as exc:
         report["blockers"].append({"code": "audit_failed", "message": str(exc)})
     report["blockers"].append({"code": "human_review_required", "message":
-        "Auditar OVP/transientes, inrush, D-022 completo, placement crítico, térmica e BOM; G0–G5 continuam pendentes."})
+        "Concluir ELEC-003, PCB-002, MECH-002 e FAB-001, incluindo transientes de PVDD, "
+        "integração do preamp OEM, retornos de potência e BOM/CPL. Consultar docs/status.md para os gates."})
     report["source_sha256"] = {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest()
                                 for p in sources if p.exists() and p.is_relative_to(ROOT)}
     report["status"] = "BLOCKED"

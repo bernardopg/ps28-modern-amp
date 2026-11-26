@@ -1,6 +1,9 @@
 # Biblioteca local da revisão B
 
 - PS28.kicad_sym: símbolo 44 pinos TPA3255DDV, PowerPAD superior; TI SLASEA8A p.3–4.
+- PS28_ISO.kicad_sym e PS28.pretty: relé G6K-2F congelado a partir do símbolo e
+  footprint KiCad usados na placa. A numeração física 1–8 segue Omron
+  K106-E1-11, p. 6.
 - PS28.pretty/WE_HCF2013_7443631000: derivado do footprint oficial KiCad HCF2013,
   ajustado ao land pattern WE rev006.000 p.1. Pad vazio é estabilidade, NÃO GND.
 - PS28.pretty/WE_860020575014: derivado do CP_Radial_D10/P5 oficial; hole0,9 mm,

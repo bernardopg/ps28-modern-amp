@@ -38650,7 +38650,7 @@
 			)
 		)
 	)
-	(footprint "Relay_SMD:Relay_DPDT_Omron_G6K-2F"
+	(footprint "PS28:Relay_DPDT_Omron_G6K-2F"
 		(layer "F.Cu")
 		(uuid "d3242900-8f97-4dd8-ab58-aa90d328cb90")
 		(at 37.875 59.75 90)

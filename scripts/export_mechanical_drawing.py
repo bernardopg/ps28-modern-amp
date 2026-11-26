@@ -11,7 +11,8 @@ def stamp_draft(path, board_sha256):
 
     reader = PdfReader(str(path))
     writer = PdfWriter()
-    for page in reader.pages:
+    for source_page in reader.pages:
+        page = writer.add_page(source_page)
         overlay = io.BytesIO()
         canvas = Canvas(overlay, pagesize=(float(page.mediabox.width), float(page.mediabox.height)))
         canvas.setFont("Helvetica", 8)
@@ -21,7 +22,6 @@ def stamp_draft(path, board_sha256):
         canvas.save()
         overlay.seek(0)
         page.merge_page(PdfReader(overlay).pages[0])
-        writer.add_page(page)
     with path.open("wb") as stream:
         writer.write(stream)
 

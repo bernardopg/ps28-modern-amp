@@ -1040,7 +1040,7 @@
 
 (rectangle (start -10.16 10.16) (end 10.16 -10.16) (stroke (width 0.254) (type default)) (fill (type background))) (pin power_in line (at -2.54 -12.7 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin power_in line (at -12.7 7.62 0) (length 2.54) (name "VIN" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin input line (at -12.7 2.54 0) (length 2.54) (name "EN/UVLO" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin passive line (at -12.7 -5.08 0) (length 2.54) (name "RON" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27))))) (pin input line (at 12.7 -2.54 180) (length 2.54) (name "FB" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27))))) (pin open_collector line (at 12.7 -5.08 180) (length 2.54) (name "PGOOD" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27))))) (pin passive line (at 12.7 7.62 180) (length 2.54) (name "BST" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27))))) (pin power_out line (at 12.7 2.54 180) (length 2.54) (name "SW" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27))))) (pin passive line (at 2.54 -12.7 90) (length 2.54) (name "EP" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
 
-(symbol "Relay:G6K-2" (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no)
+(symbol "PS28_ISO:G6K-2" (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no)
 
 (property "Reference" "K" (at 16.51 3.81 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
 
@@ -8219,13 +8219,13 @@
 
 (property "Source" "D-021/D-020 captures; see docs/power-d021.md and docs/seq-d020.md" (at 1346.2 91.44 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (pin "1" (uuid "6e428024-f1ad-589d-a6cd-50f72c31db76")) (pin "2" (uuid "a65d9dcf-ba03-588f-b97d-1ba9205ecf4f")) (instances (project "system-candidate" (path "/2e10e179-0743-5984-a76c-4020e7e5915a" (reference "R504") (unit 1)))))
 
-(symbol (lib_id "Relay:G6K-2") (at 1028.7 45.72 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "4452f48f-6f6f-5fe0-883e-33a4b7a48bf7")
+(symbol (lib_id "PS28_ISO:G6K-2") (at 1028.7 45.72 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "4452f48f-6f6f-5fe0-883e-33a4b7a48bf7")
 
 (property "Reference" "K501" (at 1028.7 40.64 0) (show_name no) (do_not_autoplace no) (effects (font (size 1 1))))
 
 (property "Value" "G6K-2F DC12" (at 1028.7 50.8 0) (show_name no) (do_not_autoplace no) (effects (font (size 1 1))))
 
-(property "Footprint" "Relay_SMD:Relay_DPDT_Omron_G6K-2F" (at 1028.7 50.8 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1))))
+(property "Footprint" "PS28:Relay_DPDT_Omron_G6K-2F" (at 1028.7 50.8 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1))))
 
 (property "Datasheet" "https://omronfs.omron.com/en_US/ecb/products/pdf/en-g6k.pdf" (at 1028.7 45.72 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
 

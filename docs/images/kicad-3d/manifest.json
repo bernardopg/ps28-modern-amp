@@ -1,10 +1,10 @@
 {
-  "renderer": "10.0.7",
-  "source_commit": "5e7c47963c46534e3a8f83aa29844df7e66d1b31",
+  "renderer": "10.0.8",
+  "source_commit": "9e07b5b8c715ff14c41231d8bbc90569c22dbbe9",
   "method": "kicad-cli pcb render; Pillow composites the backdrop and encodes the GIF only",
   "generator_sha256": "49009e4fd0b222d30962d48e9d53e15635698fbb03ee95db29e60d749a549c67",
   "pcb": "kicad/system-candidate/system-candidate.kicad_pcb",
-  "pcb_sha256": "e67ad575a8980b0f20a076bf441f6c74eef6c5992f5bccb4721df2fa06f75861",
+  "pcb_sha256": "1f69553aeaf766c5d375934530f0e6800203c31509ff54710d8bf68205b0acbd",
   "frames": 16,
   "without_available_model": [
     "H6",
@@ -473,9 +473,9 @@
   "hardware_validated": false,
   "manufacturing_approved": false,
   "asset_sha256": {
-    "system-isometric.png": "572f1714816a9e334b78ef36f5b7e863b9b20640525715f54b4435dd17a042e3",
-    "system-top.png": "faa0819cfc593470599355a3a0e886df4a8c9df03e3a72921e7c7e69d72cb1d6",
-    "system-bottom.png": "01ddf7f9021b7fe3773ba0a9c9c2856f4d1fa275a4ea9d668761ed39c8dc3213",
-    "system-orbit.gif": "37cef265b60c0bfa6d6554ee0f63bd4bc0a7fc505fd7d3119db11926223c2a7d"
+    "system-isometric.png": "46caf5a69dd21e86446208e2969ad36d5e27edd54113a94d085557621d9074df",
+    "system-top.png": "19257cd9fb79e7805f2ce4ea4fb269bc8c4f99818eda64516878a9741d28fe02",
+    "system-bottom.png": "ccc6bbea28f44091befa44119447f7b427b4e569374d595a15ea9afe19a26a5b",
+    "system-orbit.gif": "5d9b49b60d67ebc599160b71c06c00a03d6672bc5f82e643e8f1232af296907d"
   }
 }

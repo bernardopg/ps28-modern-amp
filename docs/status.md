@@ -1,6 +1,6 @@
 # Estado do projeto
 
-Atualizado em **2026-10-17**. Fonte de verdade das tasks: [backlog](../.tasks/project-backlog.md).
+Atualizado em **2026-11-26**. Fonte de verdade das tasks: [backlog](../.tasks/project-backlog.md).
 
 ## Onde estamos
 
@@ -16,6 +16,10 @@ para fabricação.
 | Requisitos | Rev.B aprovada no G0 ([baseline](sys002-baseline.md)) |
 | Térmica | Fit nominal em CAD e orçamento calculado ([bloco](../mechanical/thermal-block.md)) |
 | Testes automatizados | `make check` |
+
+O pacote de cotação foi reexportado no KiCad 10.0.8, com ERC, DRC, conexões
+abertas e paridade zerados. O gabarito 1:1 está disponível no rascunho de
+`make fab`. [Auditoria parcial e comparação de custos](production-cost-review.md).
 
 ## O que falta até a placa funcionar
 

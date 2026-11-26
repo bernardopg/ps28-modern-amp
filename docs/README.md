@@ -35,6 +35,7 @@ Tudo aqui descreve a placa atual, `kicad/system-candidate/`.
 
 - [BOM: fechamento das 235 posições](bom-closeout-2026-10-16.md) · [compras](procurement.md)
 - [Fabricação](manufacturing.md) · [revisão final de projeto](final-design-review-2026-10-16.md)
+- [Revisão de custo e preparação do pedido](production-cost-review.md)
 - [Montagem e primeira energização](bringup.md)
 
 ## Ferramentas e fluxo

@@ -12,6 +12,7 @@ import json
 import shutil
 import subprocess
 import tempfile
+from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -33,12 +34,57 @@ def write_checksums(out):
         f"{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.relative_to(out)}\n" for p in files))
 
 
+def write_csv(path, fields, rows):
+    with path.open("w", newline="") as stream:
+        writer = csv.DictWriter(stream, fieldnames=fields, lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+
+
+def export_quote_lists(out, purchase):
+    by_ref = {part["Reference"]: part for part in purchase}
+    smd_by_side = {}
+    for side in ("front", "back"):
+        path = out / f"quote-cpl-{side}.csv"
+        run("pcb", "export", "pos", "--side", side, "--format", "csv", "--units", "mm",
+            "--smd-only", "--exclude-fp-th", "--exclude-dnp", "-o", str(path), str(PCB))
+        with path.open() as stream:
+            reader = csv.DictReader(stream)
+            fields = reader.fieldnames
+            placements = [r for r in reader if r["Ref"] in by_ref]
+        write_csv(path, fields, placements)
+        refs = {r["Ref"] for r in placements}
+        if len(refs) != len(placements):
+            raise SystemExit(f"Duplicate SMT references in {path.name}")
+        smd_by_side[side] = refs
+    front, back = smd_by_side["front"], smd_by_side["back"]
+    if front & back:
+        raise SystemExit("SMT references appear on both faces.")
+    manual = by_ref.keys() - (front | back)
+    groups = defaultdict(list)
+    for refs, assembly in ((front, "SMT front"), (back, "SMT back"), (manual, "Manual")):
+        for ref in sorted(refs):
+            part = by_ref[ref]
+            key = (assembly, part["Manufacturer"], part["MPN"], part["Value"], part["Footprint"])
+            groups[key].append(ref)
+    fields = ("Assembly", "Manufacturer", "MPN", "Value", "Footprint",
+              "References", "Qty per board")
+    write_csv(out / "quote-bom.csv", fields, (
+        dict(zip(fields, (*key, ", ".join(refs), len(refs)), strict=True))
+        for key, refs in sorted(groups.items())
+    ))
+    return {"smt_front": len(front), "smt_back": len(back), "manual": len(manual)}
+
+
 def main():
     commit = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True,
                             cwd=ROOT, check=True).stdout.strip()
     dirty = bool(subprocess.run(["git", "status", "--porcelain"], capture_output=True,
                                text=True, cwd=ROOT, check=True).stdout.strip())
-    sources = [PCB, SCH, PRJ / "system-candidate.kicad_pro", Path(__file__),
+    sources = [PCB, SCH, PRJ / "system-candidate.kicad_pro", PRJ / "fp-lib-table",
+               PRJ / "sym-lib-table", *sorted(p for p in (PRJ / "libraries").rglob("*")
+                                            if p.suffix in {".kicad_sym", ".kicad_mod"}),
+               Path(__file__),
                Path(__file__).with_name("export_mechanical_drawing.py"),
                Path(__file__).with_name("audit_final_design.py"),
                ROOT / "bom/system-candidate-accessories.csv"]
@@ -86,6 +132,7 @@ def main():
             writer.writerows(positions)
     if len(placed) != len(set(placed)) or set(placed) != purchased_refs:
         raise SystemExit("Purchasing BOM/CPL references differ; draft incomplete.")
+    assembly_positions = export_quote_lists(out, purchase)
     run("sch", "export", "pdf", "-o", str(out / "schematic.pdf"), str(SCH))
     # 1:1 template: print at 100 %, check against the original board/brackets (FAB-001).
     run("pcb", "export", "pdf", "--layers", "Edge.Cuts,Dwgs.User,F.CrtYd,F.Fab", "--mode-single",
@@ -124,6 +171,7 @@ def main():
         "purchase_positions": len(purchase),
         "purchasing_metadata_pending": 0,
         "purchase_cpl_positions": len(placed),
+        "assembly_positions": assembly_positions,
         "ordered": False,
     }
     if any(hashlib.sha256(p.read_bytes()).hexdigest() != source_hashes[str(p.relative_to(ROOT))]

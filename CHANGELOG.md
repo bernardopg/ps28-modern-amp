@@ -4,6 +4,15 @@ Mudanças de infraestrutura/documentação separadas da revisão física Rev. A.
 
 ## [Unreleased]
 
+### Preparação do pedido — 2026-11-26
+
+- Exportação do gabarito compatível com pypdf 7 e listas de cotação separadas
+  por montagem SMT frontal, traseira e manual.
+- Símbolo e footprint de K501 locais, preservando pads e cobre após a mudança
+  na biblioteca KiCad 10.0.8.
+- Primeira energização inclui START e offset medido diferencialmente em J5.
+- Revisão de custo, disponibilidade parcial e opções de montagem para FAB-001.
+
 ### Pendências da reorganização — 2026-10-17
 
 - WRL do bloco térmico corrigido na origem (`ccw FALSE`, alumínio); galeria KiCad

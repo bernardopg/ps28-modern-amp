@@ -360,3 +360,9 @@ Usar D-NNN: problema, opções, fonte, consequência, responsável, status/data 
   OEM e ≤100 W médios e troca ensaios por análise. O proprietário delegou a decisão
   ("Resolva todas essas pendências, decida tudo por conta própria pelo melhor
   resultado do projeto"); registrado em `docs/sys002-baseline.md`. G4 continua humano.
+- D-041 — **Painel pode ser adaptado para reduzir o custo.** 2026-11-26.
+  O proprietário permite alterar o painel, incluindo furos e
+  conectores, quando a mudança reduzir o custo. Considerar o custo completo,
+  incluindo chicote e montagem. Confirmar folga física e manter a segregação
+  do primário AC em relação a circuitos de sinal e controle.
+  [Comparação de custo](production-cost-review.md).

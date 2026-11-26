@@ -1,0 +1,446 @@
+(footprint "Relay_DPDT_Omron_G6K-2F"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Omron G6K-2F relay package http://omronfs.omron.com/en_US/ecb/products/pdf/en-g6k.pdf")
+	(tags "Omron G6K-2F relay")
+	(property "Reference" "REF**"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(uuid "f7c74bef-6be5-46d9-a587-f901d1b3b300")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "Relay_DPDT_Omron_G6K-2F"
+		(at -0.04 6.3 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6d2f9584-4012-4423-89d4-a53c081cc562")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://omronfs.omron.com/en_US/ecb/products/pdf/en-g6k.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b0a102bc-9299-413b-b231-c2fd37595732")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "43379f71-1fdd-4ed1-8cb5-da67561037b7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "G6K-2F DC12"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "4ede8bd0-14e4-4199-9342-65de428fb486")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SelectionNotes" "12V monostable DPDT; SMD; 1315ohm; operate/release3ms max; manufacturer code includes coil voltage space"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "4ede8bd0-14e4-4199-9342-65de428fb486")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "Omron"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "4ede8bd0-14e4-4199-9342-65de428fb486")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SelectionStatus" "MPN SELECTED; supply/DFM/bench release pending"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "cd6183cb-33f7-4601-831c-7c7bbf942dc0")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Source" "D-021/D-020 captures; see docs/power-d021.md and docs/seq-d020.md"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "4ca3f840-98a4-4dc7-b59e-57a643b8cb46")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Sheetname" "system-candidate"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "7b80d5af-e185-4c97-98c7-14889cd5de7c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Sheetfile" "system-candidate.kicad_sch"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "8274be19-b8b6-4d73-99c1-c9fe36059e5d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "ki_keywords" "Miniature Relay Dual Pole DPDT Omron"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "cfc2bc67-7d09-4a2f-a5cb-bc6ac9e9f8a6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "Relay*DPDT*Omron*G6K?2*")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.35 -3.09)
+		(end -4.35 -3.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e41f11ca-3495-45c2-89e1-f72634415f1b")
+	)
+	(fp_line
+		(start -3.35 -1.95)
+		(end -3.35 -3.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f7561bd6-9b1d-485c-af7a-4e0817b21ed3")
+	)
+	(fp_line
+		(start -3.35 3.2)
+		(end -3.35 2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6d21fa78-95b0-450c-ad89-eefc78f7ba8f")
+	)
+	(fp_line
+		(start -3.34 0.6)
+		(end -3.35 -0.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "084845d6-b7ce-4cf7-a82f-64f199ee6731")
+	)
+	(fp_line
+		(start -3.34 5.1)
+		(end -3.34 4.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6dc760b9-c50d-4ec4-9e47-844c87e34c06")
+	)
+	(fp_line
+		(start -3.3 -5.09)
+		(end -3.3 -4.59)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fbc4d323-cdae-4a4a-892f-f25fba3549ed")
+	)
+	(fp_line
+		(start -3.3 -5.09)
+		(end 3.36 -5.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8f6f0ca0-6e6a-4098-bf17-fe540515b7bc")
+	)
+	(fp_line
+		(start -3.3 -4.59)
+		(end -4.35 -4.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1ec9381a-aeff-453c-a18e-564bf45c3d8d")
+	)
+	(fp_line
+		(start 3.35 -3.1)
+		(end 3.35 -1.95)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c33d4eb0-4e2f-4dfb-8854-b71db08677fe")
+	)
+	(fp_line
+		(start 3.35 -0.6)
+		(end 3.36 0.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d4f1a63d-2efd-436e-b0c9-bd2ebd9deb87")
+	)
+	(fp_line
+		(start 3.35 2)
+		(end 3.35 3.15)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c8d1b24f-d552-4dd4-8d99-9963c0db53b4")
+	)
+	(fp_line
+		(start 3.36 -5.1)
+		(end 3.36 -4.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2187ae55-6d30-40d1-8849-4f6879032d31")
+	)
+	(fp_line
+		(start 3.36 4.6)
+		(end 3.36 5.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c6cc4c8c-9ecc-41bb-822f-9aef6ea02a16")
+	)
+	(fp_line
+		(start 3.36 5.1)
+		(end -3.34 5.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9224d5a9-a964-4c7a-bd02-f9f3687ebc14")
+	)
+	(fp_line
+		(start -4.65 -5.25)
+		(end -4.65 5.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "82f06b45-162d-455c-99c7-4e44c0eeb5bb")
+	)
+	(fp_line
+		(start -4.65 -5.25)
+		(end 4.65 -5.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "87c752a3-e157-47e0-8fa0-d057c518be18")
+	)
+	(fp_line
+		(start 4.65 5.25)
+		(end -4.65 5.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "20fe9a3f-eb69-4142-8f87-db5d30704312")
+	)
+	(fp_line
+		(start 4.65 5.25)
+		(end 4.65 -5.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "65469564-7a7d-4498-8536-c7eb772210b5")
+	)
+	(fp_line
+		(start -3.24 -4)
+		(end -2.24 -5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f8b5b9c7-027c-4068-8f93-0e14bd84f782")
+	)
+	(fp_line
+		(start -3.24 5)
+		(end -3.24 -4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fc840fd7-ad0b-4db5-9bf9-89a29e6c7b10")
+	)
+	(fp_line
+		(start -2.24 -5)
+		(end 3.26 -5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3dd4b1d1-d7c5-4e48-b4ef-d315c0213323")
+	)
+	(fp_line
+		(start 3.26 -5)
+		(end 3.26 5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0ecdc305-5c89-4744-96be-e62d5cf4342b")
+	)
+	(fp_line
+		(start 3.26 5)
+		(end -3.24 5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6bf5bfe8-35b2-4319-bdb9-00f4d2812ca1")
+	)
+	(pad "1" smd rect
+		(at -3.5 -3.81)
+		(size 1.8 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c0f3c516-b3cf-45d0-9870-819c1a110c25")
+	)
+	(pad "2" smd rect
+		(at -3.5 -1.27)
+		(size 1.8 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "00211984-ef8d-4e6f-80bf-4632cc2098ad")
+	)
+	(pad "3" smd rect
+		(at -3.5 1.27)
+		(size 1.8 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ac6b9a45-5b18-4f71-af6b-48293b8db33d")
+	)
+	(pad "4" smd rect
+		(at -3.5 3.81)
+		(size 1.8 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "8722e119-2fb7-450d-9fb8-af9e482dc091")
+	)
+	(pad "5" smd rect
+		(at 3.5 3.81)
+		(size 1.8 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4200e31e-796f-40a8-8504-e7a942cde984")
+	)
+	(pad "6" smd rect
+		(at 3.5 1.27)
+		(size 1.8 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7d990178-53db-4a94-bd39-34344773efb6")
+	)
+	(pad "7" smd rect
+		(at 3.5 -1.27)
+		(size 1.8 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2a814efb-f845-44c7-a929-d79f86626890")
+	)
+	(pad "8" smd rect
+		(at 3.5 -3.81)
+		(size 1.8 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c3024e44-944a-4a3e-91ca-d53c13eadd01")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Relay_SMD.3dshapes/Relay_DPDT_Omron_G6K-2F.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

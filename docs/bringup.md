@@ -24,8 +24,12 @@ pasta/TIM fino ≥3 W/(m·K), calços de precisão, chave Allen M3.
    (carga dos 2×4700 µF). Se ficar acesa: desligar e procurar curto.
 2. Medir nos TPs da tabela abaixo; limites em [requisitos](requirements.md) REQ-003/004.
    PVDD < 53,5 V sempre.
-3. LEDs: PVDD, RAILS_OK e RUN acesos; FAULT e CLIP_OTW apagados.
-4. Desligar, esperar o LED PVDD apagar, medir PVDD < 5 V antes de tocar na placa.
+3. Com RAILS_OK aceso, pressionar START (contato momentâneo em J401).
+   Conferir RUN e AUDIO acesos, FAULT e CLIP_OTW apagados.
+4. Sem sinal e com o woofer desconectado, medir em V DC com multímetro isolado
+   a bateria diretamente entre J5 pino 1 (SPK+) e pino 2 (SPK−). Prosseguir
+   somente com valor absoluto estável de até 50 mV (alvo de 10 mV).
+5. Desligar, esperar o LED PVDD apagar, medir PVDD < 5 V antes de tocar na placa.
 
 ## 3. Woofer
 
@@ -39,8 +43,9 @@ Desligar, aguardar descarga e diagnosticar; não insistir por tentativa.
 
 ## Pontos de medida e LEDs da placa (PCB-004)
 
-Ponta preta do multímetro sempre em um TP **GND** (há um em cada ponta da placa).
-Nunca usar SPK+/SPK− como referência: são saídas ativas.
+Para os TPs abaixo, usar um TP **GND** como referência. A medição de offset
+em J5 é diferencial, com multímetro isolado. Nunca conectar SPK+ ou SPK−
+ao GND ou à garra terra do osciloscópio.
 
 | TP | Esperado (aparelho ligado, em repouso) |
 |---|---|
@@ -53,7 +58,7 @@ Nunca usar SPK+/SPK− como referência: são saídas ativas.
 | GVDD | ~11 V (gerado pelo TPA) |
 | RST, ROK | 3,3 V quando operando |
 | FLT, OTW | alto = normal; baixo = falha / clip-térmico |
-| DCOK | alto quando sem DC na saída |
+| DCOK | alto quando o viés de INPUT_A e INPUT_B está nas janelas de entrada |
 | IN, D+, D−, INA, INB, CT | sinais: medir com osciloscópio, referência GND |
 
 LEDs: **PVDD** aceso = bulk carregado (não mexer na placa enquanto aceso);
