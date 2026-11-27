@@ -1,0 +1,28 @@
+Referências,Candidato,Status técnico,Verificação antes de liberar,MPN,Estoque,USD inicial,Catálogo
+U302,C2071198,Mesmo CI e package DDA em outra apresentação,Confirmar quantidade mínima e inspeção do pad térmico no montador,LM5164DDAT,195,3.2568,https://jlcpcb.com/partdetail/C2071198
+U406 U407 U417,C1850266,Mesmo package DCT com código obsoleto,Preferir DCTR de canal autorizado; aceitar E6 somente com rastreabilidade e confirmação de processo,SN74LVC2G74DCTRE6,558,0.874,https://jlcpcb.com/partdetail/C1850266
+Q707,C20917,Match de MPN da AOS,Confirmar fabricante AOS e datasheet de Rds(on) para Vgs 2.5 V,AO3400A,1332911,0.0778,https://jlcpcb.com/partdetail/C20917
+C25 C29 C402,C2167322,Match de MPN KYOCERA AVX,Confirmar fabricante físico e 10 nF X7R 100 V,06031C103KAT2A,8928,0.013,https://jlcpcb.com/partdetail/C2167322
+C24 C28,C597448,Match de MPN KYOCERA AVX,Confirmar fabricante físico e 1 nF C0G 100 V,12061A102JAT2A,2169,0.1095,https://jlcpcb.com/partdetail/C597448
+C16 C17 C18 C19,C106856,Mesmo nominal e footprint 0603; 50 V em lugar de 25 V,Conferir capacitância efetiva e transientes nos quatro bootstraps,CC0603KRX7R9BB333,4185697,0.0039,https://jlcpcb.com/partdetail/C106856
+C10 C11 C12 C13,C13832,Candidato 1 uF 100 V X7R 1206,Conferir derating a 53.5 V e laço PVDD,CL31B105KCHNNNE,72760,0.0585,https://jlcpcb.com/partdetail/C13832
+C6 C7 C9,C29936,Candidato 1 uF 16 V X7R 0603,Conferir capacitância efetiva de DVDD AVDD e VBG,CL10B105KA8NNNC,3223559,0.0104,https://jlcpcb.com/partdetail/C29936
+C404,C605213,Candidato 180 nF 25 V X7R 0603,Conferir faixa efetiva e timeout de 0.62 a 1.44 s,CC0603KRX7R8BB184,3000,0.0102,https://jlcpcb.com/partdetail/C605213
+C601 C604,C77093,Candidato 10 uF 25 V X7R 1206,Conferir capacitância efetiva a 16 V e ±15 V na sequência,GRM31CR71E106KA12L,5264,0.1964,https://jlcpcb.com/partdetail/C77093
+C310 C311,C86054,Candidato 2.2 uF 100 V X7R 1210,Recalcular CIN efetiva e ripple LM5164 com curva Murata,GRM32ER72A225KA35L,27671,0.2644,https://jlcpcb.com/partdetail/C86054
+C313,C113805,Candidato 3.3 nF 100 V X7R 0603,Conferir filtro de ripple COT e tolerância,CC0603KRX7R0BB332,22016,0.0152,https://jlcpcb.com/partdetail/C113805
+R204 R205 R206 R207,C137233,Candidato 75 ohm 1% 1206,Conferir potência e tensão usadas no circuito,RC1206FR-0775RL,162617,0.0063,https://jlcpcb.com/partdetail/C137233
+R312,C705780,Candidato 49.9 kΩ 0.1% 0603,Conferir coeficiente térmico e tolerância de AUX,RT0603BRD0749K9L,137549,0.0246,https://jlcpcb.com/partdetail/C705780
+J2 J401,C492401,Candidato header 1x2 de 2.54 mm,Conferir haste e chicote; confirmar inserção THT,PZ254V-11-02P,865426,0.0169,https://jlcpcb.com/partdetail/C492401
+JP701,C2937625,Candidato header 1x3 de 2.54 mm,Conferir shunt e altura,PZ254V-11-03P,938486,0.019,https://jlcpcb.com/partdetail/C2937625
+C1 C201 C202,C178715,Candidato 470 uF 35 V radial 10 x 16 mm,Conferir passo ESR ripple altura e vida útil,EEUFR1V471,450,0.4619,https://jlcpcb.com/partdetail/C178715
+C14 C15,C5110290,Candidato 680 uF 63 V radial 12.5 x 40 mm,Conferir passo 5 mm ESR ripple e folga dos terminais,EKY-630ELL681MK40S,500,0.617,https://jlcpcb.com/partdetail/C5110290
+C603,C1668333,Sufixo da família UHE para 120 uF 63 V,Conferir embalagem desenho e polaridade,UHE1J121MPD1TD,1950,0.3205,https://jlcpcb.com/partdetail/C1668333
+L301,C5364067,Candidato 68 uH com outro corpo,Conferir land pattern Isat Irms DCR e perdas a 300 kHz. Preferir Coilcraft por sourcing,7447714680,502,1.4615,https://jlcpcb.com/partdetail/C5364067
+C301 C302,,Sourcing obrigatório enquanto não houver equivalente auditado,4700 uF 63 V 30 x 30 mm e 3.49 Arms a 120 Hz; conferir passo e vida útil,,,,
+F301,,Sourcing do porta-fusível especificado,Compatibilidade com cartucho 5 x 20 mm e rating DC; cotar cartucho instalado,,,,
+C22 C23 C26 C27,C328800,Candidato de filme em triagem sem equivalência fechada,Exigir polipropileno e conferir dv/dt ESR corrente passo e altura; descarte opções de poliéster,C242A474J2SA201,39391,0.1392,https://jlcpcb.com/partdetail/C328800
+C203 C109,,Sourcing WIMA original ou engenharia,Manter tecnologia dielétrica e geometria respectiva,,,,
+R201,,Sourcing exato 15 ohm 3 W,Descartar candidatos de 150 ohm; verificar montagem vertical e chama,,,,
+R301,C1369769,Candidato axial a confirmar pelo desenho,Conferir 4.7 kΩ 2 W tensão e tolerância a falha; pad e diâmetro,RR02J4K7TB,243,0.1853,https://jlcpcb.com/partdetail/C1369769
+R423 R424 R425 R514 R311 R313 R505 R508,,Sourcing dos valores exatos 0.1% preferível,Não arredondar valores; recalcular janelas PVDD AUX VMID DC e ganho do buck,,,,

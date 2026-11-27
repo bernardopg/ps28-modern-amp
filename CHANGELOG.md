@@ -12,6 +12,8 @@ Mudanças de infraestrutura/documentação separadas da revisão física Rev. A.
   na biblioteca KiCad 10.0.8.
 - Primeira energização inclui START e offset medido diferencialmente em J5.
 - Revisão de custo, disponibilidade parcial e opções de montagem para FAB-001.
+- Dossiê de cotação JLCPCB e PCBWay, com estimativa de tributos, auditoria da
+  BOM do portal e pacote de arquivos da revisão cotada.
 
 ### Pendências da reorganização — 2026-10-17
 

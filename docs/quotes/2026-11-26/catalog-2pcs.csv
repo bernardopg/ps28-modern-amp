@@ -1,0 +1,110 @@
+Manufacturer,MPN,References,Qty,Status,Candidates,Front,Back,Manual,Code,Library,Preferred,Stock,QuoteQty,PriceUSD,TotalUSD,URL
+Alpha & Omega Semiconductor,AO3400A,Q707,2,Sem correspondência exata,"AO3400A Alpha & Omega Semicon / AO3400A BORN / AO3400A UMW(Youtai Semiconductor Co., Ltd.) / AO3400A HUASHUO / AO3400A TECH PUBLIC / AO3400A ElecSuper / AO3400A JSMSEMI / AO3400A MSKSEMI / AO3400A FUXINSEMI",,,,,,,,,,,
+Coilcraft,MSS1246T-683MLC,L301,2,Sem correspondência exata,,,,,,,,,,,,
+Diodes Incorporated,1N4148W-7-F,D501,2,Encontrado,,0,1,0,C83528,expand,False,6049,20,0.0289,0.5780,https://www.lcsc.com/product-detail/switching-diodes_diodes-incorporated-1n4148w-7-f_C83528.html
+Diodes Incorporated,BAT54-7-F,D503 D504,4,Encontrado,,0,2,0,C106920,expand,False,37564,9,0.0357,0.3213,https://www.lcsc.com/product-detail/schottky-diodes_diodes-incorporated-bat54-7-f_C106920.html
+Diodes Incorporated,BZT52C15-7-F,D502,2,Encontrado,,0,1,0,C177014,expand,False,44512,15,0.1413,2.1195,https://www.lcsc.com/product-detail/zener-diodes_diodes-incorporated-bzt52c15-7-f_C177014.html
+Diodes Incorporated,BZT52C16-7-F,D601 D604,4,Encontrado,,0,2,0,C397929,expand,False,2237,20,0.1432,2.8640,https://www.lcsc.com/product-detail/zener-diodes_diodes-incorporated-bzt52c16-7-f_C397929.html
+Diodes Incorporated,MMBT3904-7-F,Q501 Q502,4,Encontrado,,0,2,0,C94514,expand,False,252852,10,0.0552,0.5520,https://lcsc.com/product-detail/bipolar-bjt_diodes-incorporated-mmbt3904-7-f_C94514.html
+JST,B2B-XH-A(LF)(SN),J8,2,Encontrado,,0,0,1,C158012,expand,False,431097,2,0.0365,0.0730,https://lcsc.com/product-detail/wire-to-board-connector_jst-b2b-xh-a-lf-sn_C158012.html
+JST,B2P-VH(LF)(SN),J5,2,Encontrado,,0,0,1,C160315,expand,False,140758,2,0.054,0.108,https://www.lcsc.com/product-detail/wire-to-board-connector_jst-b2p-vh-lf-sn_C160315.html
+JST,B3P-VH(LF)(SN),J301,2,Encontrado,,0,0,1,C160316,expand,False,41665,2,0.0852,0.1704,https://www.lcsc.com/product-detail/wire-to-board-connector_jst-b3p-vh-lf-sn_C160316.html
+JST,B7B-XH-A(LF)(SN),J7,2,Encontrado,,0,0,1,C144398,expand,False,17684,2,0.1117,0.2234,https://www.lcsc.com/product-detail/wire-to-board-connector_jst-b7b-xh-a-lf-sn_C144398.html
+KEMET,C0603C104K5RACTU,C2 C4 C5 C320 C406 C407 C408 C409 C410 C411 C412 C413 C414 C415 C416 C417 C418 C419 C420 C421 C422 C423 C505 C506 C507 C508 C602 C605,56,Encontrado,,1,27,0,C127833,expand,False,1820,66,0.0691,4.5606,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_kemet-c0603c104k5ractu_C127833.html
+KEMET,C0603C334K4RACTU,C509 C511,4,Encontrado,,0,2,0,C2167362,expand,False,2865,6,0.0514,0.3084,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_kemet-c0603c334k4ractu_C2167362.html
+KEMET,C0603C472J5GACTU,C503 C504,4,Encontrado,,0,2,0,C2167348,expand,False,1195,6,0.0565,0.3390,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_kemet-c0603c472j5gactu_C2167348.html
+KEMET,C0603C560J5GACTU,C314,2,Encontrado,,0,1,0,C2168526,expand,False,23,20,0.0127,0.2540,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_kemet-c0603c560j5gactu_C2168526.html
+KEMET,C0805C104K5RACTU,C107 C108,4,Encontrado,,0,2,0,C3018562,expand,False,6842,20,0.0865,1.7300,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_kemet-c0805c104k5ractu_C3018562.html
+KYOCERA AVX,06031C103KAT2A,C25 C29 C402,6,Sem correspondência exata,06031C103KAT2A --,,,,,,,,,,,
+KYOCERA AVX,12061A102JAT2A,C24 C28,4,Sem correspondência exata,12061A102JAT2A --,,,,,,,,,,,
+Lite-On,LTST-C171GKT,D701 D702 D703 D704 D705 D706,12,Encontrado,,6,0,0,C913075,expand,False,12601,16,0.0334,0.5344,https://www.lcsc.com/product-detail/led-indication-discrete_lite-on-ltst-c171gkt_C913075.html
+Littelfuse,SMCJ51A,D303,2,Encontrado,,1,0,0,C1973078,expand,False,5,2,0.1613,0.3226,https://www.lcsc.com/product-detail/esd-and-surge-protection-tvs-esd_littelfuse-smcj51a_C1973078.html
+Murata,GCM155R71H222KA37D,C312,2,Encontrado,,0,1,0,C126534,expand,False,251514,20,0.0064,0.1280,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_murata-electronics-gcm155r71h222ka37d_C126534.html
+Murata,GRM155R71E473KA88D,C8,2,Encontrado,,0,1,0,C77017,expand,False,50960,20,0.0083,0.1660,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_murata-electronics-grm155r71e473ka88d_C77017.html
+Murata,GRM188R61E106MA73D,C403,2,Encontrado,,0,1,0,C91606,expand,False,222705,20,0.0989,1.9780,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_murata-electronics-grm188r61e106ma73d_C91606.html
+Murata,GRM188R71C105KA12D,C6 C7 C9,6,Estoque insuficiente,,0,3,0,C97890,expand,False,0,20,0.0226,0.4520,
+Murata,GRM188R71E105KA12D,C405,2,Encontrado,,0,1,0,C86020,expand,False,87765,10,0.0385,0.3850,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_murata-electronics-grm188r71e105ka12d_C86020.html
+Murata,GRM188R71E184KA88D,C404,2,Estoque insuficiente,,0,1,0,C710926,expand,False,0,5,0.0503,0.2515,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_murata-electronics-grm188r71e184ka88d_C710926.html
+Murata,GRM188R71E333KA01D,C16 C17 C18 C19,8,Estoque insuficiente,,0,4,0,C77384,expand,False,0,20,0.0236,0.4720,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_murata-electronics-grm188r71e333ka01d_C77384.html
+Murata,GRM21BR61H106KE43L,C401,2,Encontrado,,0,1,0,C440198,base,False,812336,5,0.1213,0.6065,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_murata-electronics-grm21br61h106ke43l_C440198.html
+Murata,GRM31CR72A105KA01L,C10 C11 C12 C13,8,Estoque insuficiente,,2,2,0,C77097,expand,False,0,12,0.0739,0.8868,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_murata-electronics-grm31cr72a105ka01l_C77097.html
+Nichicon,UHE1J121MPD,C603,2,Estoque insuficiente,,0,0,1,C6006399,expand,False,0,28,0.3177,8.8956,https://www.lcsc.com/product-detail/horn-type-electrolytic-capacitors_nichicon-uhe1j121mpd_C6006399.html
+Nichicon,UHE1J681MHD,C14 C15,4,Estoque insuficiente,,0,0,2,C1580298,expand,False,0,6,1.7263,10.3578,https://www.lcsc.com/product-detail/aluminum electrolytic capacitors - leaded_nichicon_uhe1j681mhd_C1580298.html
+Omron,G6K-2F DC12,K501,2,Encontrado,,1,0,0,C397197,expand,False,89,2,7.7066,15.4132,https://www.lcsc.com/product-detail/signal-relays_omron-electronics-g6k-2f-dc12_C397197.html
+Rubycon,63USC4700MEFCSN30X30,C301 C302,4,Estoque insuficiente,,0,0,2,C1498587,expand,False,0,4,3.2429,12.9716,https://www.lcsc.com/product-detail/horn-type-electrolytic-capacitors_rubycon-63usc4700mefcsn30x30_C1498587.html
+Schurter,0031.8201,F301,2,Estoque insuficiente,,0,0,1,C3204125,expand,False,0,13,0.7142,9.2846,https://www.lcsc.com/product-detail/fuseholders_schurter-0031-8201_C3204125.html
+Sullins,PBC02SAAN,J2,2,Sem correspondência exata,PBC02SAAN Sullins Connector Solutions,,,,,,,,,,,
+Sullins Connector Solutions,PBC02SAAN,J401,2,Estoque insuficiente,,0,0,1,C3327429,expand,False,0,10,0.1358,1.3580,https://www.lcsc.com/product-detail/pin-headers_sullins-connector-solutions-pbc02saan_C3327429.html
+Sullins Connector Solutions,PBC03SAAN,JP701,2,Estoque insuficiente,,0,0,1,C3333754,expand,False,0,10,0.1943,1.9430,https://www.lcsc.com/product-detail/pin-headers_sullins-connector-solutions-pbc03saan_C3333754.html
+Susumu,RG1608P-4992-B-T5,R312,2,Estoque insuficiente,,0,1,0,C2073398,expand,False,0,5,0.312,1.560,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_susumu-rg1608p-4992-b-t5_C2073398.html
+TDK,C3216X7R1E106K160AB,C601 C604,4,Estoque insuficiente,,0,2,0,C3850471,expand,False,0,5,0.1177,0.5885,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_tdk-c3216x7r1e106k160ab_C3850471.html
+TDK,CGA3E2X7R2A332K080AA,C313,2,Estoque insuficiente,,0,1,0,C3860048,expand,False,0,10,0.0155,0.1550,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_tdk-cga3e2x7r2a332k080aa_C3860048.html
+TDK,CGA6N3X7R2A225K230AB,C310 C311,4,Estoque insuficiente,,0,2,0,C6112656,expand,False,0,5,0.2414,1.2070,
+Taiyo Yuden,EMK212BJ106KG-T,C3 C20 C21,6,Encontrado,,3,0,0,C87157,expand,False,7462,20,0.1699,3.3980,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_taiyo-yuden-emk212bj106kg-t_C87157.html
+Taiyo Yuden,TMK325B7226KMHT,C315 C316,4,Encontrado,,0,2,0,C2168048,expand,False,236,5,1.4288,7.1440,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_taiyo-yuden-tmk325b7226kmht_C2168048.html
+Texas Instruments,LM5164DDAR,U302,2,Estoque insuficiente,,0,1,0,C477928,expand,False,0,2,3.2961,6.5922,https://www.lcsc.com/product-detail/dc-dc-converters_texas-instruments-lm5164ddar_C477928.html
+Texas Instruments,LP2985-33DBVR,U401,2,Encontrado,,0,1,0,C95414,expand,False,123094,5,0.2185,1.0925,https://www.lcsc.com/product-detail/voltage-regulators-linear-low-drop-out-ldo-regulators_texas-instruments-lp2985-33dbvr_C95414.html
+Texas Instruments,OPA1656ID,U2 U3,4,Encontrado,,0,2,0,C1346368,expand,False,43,4,1.9737,7.8948,https://www.lcsc.com/product-detail/audio-amplifiers_texas-instruments-opa1656id_C1346368.html
+Texas Instruments,SN74LVC1G06DBVR,U411,2,Encontrado,,0,1,0,C840103,expand,False,8802,6,0.1221,0.7326,https://www.lcsc.com/product-detail/inverters_texas-instruments-sn74lvc1g06dbvr_C840103.html
+Texas Instruments,SN74LVC1G07DBVR,U409 U419,4,Encontrado,,0,2,0,C7829,expand,False,25811,8,0.091,0.728,https://www.lcsc.com/product-detail/buffers-drivers-receivers-transceivers_texas-instruments-sn74lvc1g07dbvr_C7829.html
+Texas Instruments,SN74LVC1G08DBVR,U410 U415,4,Encontrado,,0,2,0,C7666,expand,False,96875,8,0.0464,0.3712,https://www.lcsc.com/product-detail/logic-gates_texas-instruments-sn74lvc1g08dbvr_C7666.html
+Texas Instruments,SN74LVC1G14DBVR,U405,2,Encontrado,,0,1,0,C7835,expand,False,160772,6,0.0577,0.3462,https://www.lcsc.com/product-detail/inverters_texas-instruments-sn74lvc1g14dbvr_C7835.html
+Texas Instruments,SN74LVC1G32DBVR,U408 U418,4,Encontrado,,0,2,0,C10096,expand,False,139022,8,0.066,0.528,https://www.lcsc.com/product-detail/logic-gates_texas-instruments-sn74lvc1g32dbvr_C10096.html
+Texas Instruments,SN74LVC2G74DCTR,U406 U407 U417,6,Estoque insuficiente,,0,3,0,C79339,expand,False,0,6,0.4501,2.7006,https://www.lcsc.com/product-detail/flip-flops_texas-instruments-sn74lvc2g74dctr_C79339.html
+Texas Instruments,TMUX6219DGKR,U503,2,Encontrado,,0,1,0,C2876423,expand,False,163,2,6.1306,12.2612,https://www.lcsc.com/product-detail/analog switches / multiplexers_texas instruments_tmux6219dgkr_C2876423.html
+Texas Instruments,TPA3255DDVR,U1,2,Encontrado,,1,0,0,C468240,expand,False,1609,2,6.1666,12.3332,https://www.lcsc.com/product-detail/audio-amplifiers_texas-instruments-tpa3255ddvr_C468240.html
+Texas Instruments,TPS3700DDCR,U303 U412 U413 U501 U502 U504,12,Encontrado,,1,5,0,C33002,expand,False,6958,12,1.2307,14.7684,https://www.lcsc.com/product-detail/comparators_texas-instruments-tps3700ddcr_C33002.html
+Texas Instruments,TPS3808G33DBVR,U402 U403 U404 U414 U416,10,Encontrado,,0,5,0,C43698,expand,False,364,10,0.2968,2.9680,https://www.lcsc.com/product-detail/supervisor-and-reset-ics_texas-instruments-tps3808g33dbvr_C43698.html
+Vishay,1N4007-E3/54,D201,2,Encontrado,,0,0,1,C84643,expand,False,22537,2,0.1123,0.2246,https://www.lcsc.com/product-detail/diodes-general-purpose_vishay-intertech-1n4007-e3-54_C84643.html
+Vishay,AC03000001509JAC00,R201,2,Estoque insuficiente,,0,0,1,C1364488,expand,False,0,79,0.1109,8.7611,https://www.lcsc.com/product-detail/through-hole-resistors_vishay-intertech-ac03000001509jac00_C1364488.html
+Vishay,CRCW0603100KFKEA,R323 R401 R402 R403 R404 R405 R406 R428 R429 R430 R502 R511 R513,26,Encontrado,,1,12,0,C844916,expand,False,1017505,36,0.0037,0.1332,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_vishay-intertech-crcw0603100kfkea_C844916.html
+Vishay,CRCW060310K0FKEA,R407 R512 R605,6,Encontrado,,0,3,0,C844918,expand,False,860138,20,0.0039,0.0780,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_vishay-intertech-crcw060310k0fkea_C844918.html
+Vishay,CRCW06031K00FKEA,R408 R503 R504,6,Encontrado,,0,3,0,C844920,expand,False,1036866,20,0.0038,0.0760,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_vishay-intertech-crcw06031k00fkea_C844920.html
+Vishay,CRCW060322K0FKEA,R3,2,Encontrado,,1,0,0,C844758,expand,False,22205,20,0.0036,0.0720,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_vishay-intertech-crcw060322k0fkea_C844758.html
+Vishay,CRCW06032K20FKEA,R501,2,Encontrado,,0,1,0,C844925,expand,False,82959,20,0.0038,0.0760,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_vishay-intertech-crcw06032k20fkea_C844925.html
+Vishay,CRCW060330K0FKEA,R4,2,Encontrado,,1,0,0,C844774,expand,False,5418,20,0.0068,0.1360,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_vishay-intertech-crcw060330k0fkea_C844774.html
+Vishay,CRCW06034K70FKEA,R9,2,Encontrado,,1,0,0,C844931,expand,False,1036781,20,0.0038,0.0760,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_vishay-intertech-crcw06034k70fkea_C844931.html
+Vishay,CRCW0805100KFKEA,R102 R720,4,Encontrado,,1,1,0,C844935,expand,False,155085,20,0.0071,0.1420,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_vishay-intertech-crcw0805100kfkea_C844935.html
+Vishay,CRCW080510K0FKEA,R107 R108 R715 R716,8,Encontrado,,2,2,0,C844937,expand,False,127073,20,0.008,0.160,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_vishay-intertech-crcw080510k0fkea_C844937.html
+Vishay,CRCW08051K00FKEA,R101,2,Encontrado,,0,1,0,C844939,expand,False,218780,20,0.0074,0.1480,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_vishay-intertech-crcw08051k00fkea_C844939.html
+Vishay,CRCW08052K20FKEA,R702 R703 R704 R705 R706,10,Encontrado,,5,0,0,C844835,expand,False,21244,20,0.0106,0.2120,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_vishay-intertech-crcw08052k20fkea_C844835.html
+Vishay,CRCW120610K0FKEA,R602 R604,4,Encontrado,,0,2,0,C242483,expand,False,78146,12,0.0138,0.1656,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_vishay-intertech-crcw120610k0fkea_C242483.html
+Vishay,CRCW12063R30FKEA,R1 R2 R5 R6,8,Encontrado,,4,0,0,C844037,expand,False,9156,10,0.0351,0.3510,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_vishay-intertech-crcw12063r30fkea_C844037.html
+Vishay,CRCW120647K0FKEA,R701,2,Encontrado,,1,0,0,C844663,expand,False,4386,15,0.0208,0.3120,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_vishay-intertech-crcw120647k0fkea_C844663.html
+Vishay,CRCW120675R0FKEA,R204 R205 R206 R207,8,Estoque insuficiente,,0,4,0,C2077951,expand,False,0,15,0.0132,0.1980,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_vishay-intertech-crcw120675r0fkea_C2077951.html
+Vishay,CRCW2512470RFKEG,R601 R603,4,Encontrado,,0,2,0,C2077009,expand,False,1087,6,0.1843,1.1058,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_vishay-intertech-crcw2512470rfkeg_C2077009.html
+Vishay,P600J-E3/54,D301 D302,4,Encontrado,,0,0,2,C5224075,expand,False,16,4,1.143,4.572,https://www.lcsc.com/product-detail/diodes-general-purpose_vishay-intertech-p600j-e3-54_C5224075.html
+Vishay,PR02000204701JA100,R301,2,Estoque insuficiente,,0,0,1,C3009180,expand,False,0,93,0.0943,8.7699,https://www.lcsc.com/product-detail/through-hole-resistors_vishay-intertech-pr02000204701ja100_C3009180.html
+Vishay,S1M-E3/61T,D602 D603 D707,6,Encontrado,,1,2,0,C144860,expand,False,181990,14,0.0364,0.5096,https://www.lcsc.com/product-detail/diodes-general-purpose_vishay-intertech-s1m-e3-61t_C144860.html
+Vishay,TNPW12061K00BEEA,R202,2,Encontrado,,0,1,0,C844471,expand,False,13487,5,0.3035,1.5175,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_vishay-intertech-tnpw12061k00beea_C844471.html
+Vishay,TNPW12062K20BEEA,R203,2,Encontrado,,0,1,0,C2089352,expand,False,20,5,0.6023,3.0115,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_vishay-intertech-tnpw12062k20beea_C2089352.html
+WIMA,MKP2C041001N00JSSD,C203,2,Estoque insuficiente,,0,0,1,C19825149,expand,False,0,3,3.3864,10.1592,https://www.lcsc.com/product-detail/film-capacitors_wima-mkp2c041001n00jssd_C19825149.html
+WIMA,MKP2D034701M00JSSD,C22 C23 C26 C27,8,Estoque insuficiente,,0,0,4,C6990555,expand,False,0,8,0.9948,7.9584,https://www.lcsc.com/product-detail/polypropylene-film-capacitors-cbb_wima-mkp2d034701m00jssd_C6990555.html
+WIMA,MKS2C042201K00JSSD,C109,2,Estoque insuficiente,,0,0,1,C32710545,expand,False,0,441,0.0198,8.7318,
+Wurth Elektronik,691137710002,J1,2,Encontrado,,0,0,1,C5332011,expand,False,986,2,0.7063,1.4126,
+Wurth Elektronik,7443631000,L1 L2,4,Encontrado,,2,0,0,C2651188,expand,False,29,4,9.6983,38.7932,https://www.lcsc.com/product-detail/power-inductors_wurth-elektronik-7443631000_C2651188.html
+Wurth Elektronik,860020575014,C1 C201 C202,6,Estoque insuficiente,,0,0,3,C6715364,expand,False,0,18,0.5045,9.0810,
+YAGEO,CC0603KRX7R8BB684,C510 C512,4,Encontrado,,0,2,0,C2838708,expand,False,25002,20,0.0187,0.3740,https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_yageo-cc0603krx7r8bb684_C2838708.html
+YAGEO,RT0603BRD07100KL,R310,2,Encontrado,,0,1,0,C122538,expand,False,1351669,20,0.0208,0.4160,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_yageo-rt0603brd07100kl_C122538.html
+YAGEO,RT0603BRD07101KL,R425,2,Sem correspondência exata,,,,,,,,,,,,
+YAGEO,RT0603BRD0710KL,R111,2,Encontrado,,0,1,0,C95204,expand,False,1950780,20,0.0238,0.4760,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_yageo-rt0603brd0710kl_C95204.html
+YAGEO,RT0603BRD07115KL,R506 R509,4,Encontrado,,0,2,0,C861084,expand,False,889,20,0.0354,0.7080,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_yageo-rt0603brd07115kl_C861084.html
+YAGEO,RT0603BRD0711K5L,R516,2,Encontrado,,0,1,0,C705719,expand,False,471,20,0.046,0.920,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_yageo-rt0603brd0711k5l_C705719.html
+YAGEO,RT0603BRD071K5L,R515,2,Encontrado,,0,1,0,C705741,expand,False,304773,20,0.0316,0.6320,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_yageo-rt0603brd071k5l_C705741.html
+YAGEO,RT0603BRD071ML,R420 R422 R426,6,Encontrado,,0,3,0,C326730,expand,False,43558,20,0.0362,0.7240,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_yageo-rt0603brd071ml_C326730.html
+YAGEO,RT0603BRD0730K1L,R423,2,Estoque insuficiente,,0,1,0,C705764,expand,False,2,20,0.0361,0.7220,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_yageo-rt0603brd0730k1l_C705764.html
+YAGEO,RT0603BRD07357KL,R514,2,Estoque insuficiente,,0,1,0,C861341,expand,False,0,6,0.0163,0.0978,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_yageo-rt0603brd07357kl_C861341.html
+YAGEO,RT0603BRD073K3L,R517 R518,4,Encontrado,,0,2,0,C309653,expand,False,171340,20,0.0323,0.6460,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_yageo-rt0603brd073k3l_C309653.html
+YAGEO,RT0603BRD07453KL,R311 R313,4,Estoque insuficiente,,0,2,0,C861412,expand,False,7,20,0.0395,0.7900,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_yageo-rt0603brd07453kl_C861412.html
+YAGEO,RT0603BRD0746K4L,R421,2,Encontrado,,0,1,0,C861420,expand,False,16028,20,0.057,1.140,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_yageo-rt0603brd0746k4l_C861420.html
+YAGEO,RT0603BRD0764K9L,R427,2,Encontrado,,0,1,0,C861510,expand,False,12745,20,0.0575,1.1500,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_yageo-rt0603brd0764k9l_C861510.html
+YAGEO,RT0603BRD076K04L,R321,2,Encontrado,,1,0,0,C728595,expand,False,6653,20,0.0477,0.9540,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_yageo-rt0603brd076k04l_C728595.html
+YAGEO,RT0603BRD07787KL,R505 R508,4,Estoque insuficiente,,0,2,0,C7064986,expand,False,0,9,0.0999,0.8991,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_yageo-rt0603brd07787kl_C7064986.html
+YAGEO,RT0603BRD0778K7L,R507 R510,4,Encontrado,,0,2,0,C861558,expand,False,6478,20,0.0436,0.8720,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_yageo-rt0603brd0778k7l_C861558.html
+YAGEO,RT0603BRD077K32L,R322,2,Encontrado,,1,0,0,C861563,expand,False,5536,20,0.0343,0.6860,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_yageo-rt0603brd077k32l_C861563.html
+YAGEO,RT0603BRD078K87L,R110,2,Encontrado,,0,1,0,C861593,expand,False,333,20,0.029,0.580,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_yageo-rt0603brd078k87l_C861593.html
+YAGEO,RT0603BRD07909KL,R424,2,Sem correspondência exata,,,,,,,,,,,,
+YAGEO,RT1206BRD07931KL,R320,2,Encontrado,,1,0,0,C870939,expand,False,4407,6,0.0874,0.5244,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_yageo-rt1206brd07931kl_C870939.html
+onsemi,BCP53T1G,Q602,2,Encontrado,,0,1,0,C134063,expand,False,2697,5,0.4553,2.2765,https://www.lcsc.com/product-detail/bipolar-bjt_onsemi-bcp53t1g_C134063.html
+onsemi,BCP56T1G,Q601,2,Encontrado,,0,1,0,C46807,expand,False,15959,5,0.221,1.105,https://www.lcsc.com/product-detail/bipolar-bjt_onsemi-bcp56t1g_C46807.html
+onsemi,BSS138LT1G,Q603 Q701 Q702 Q703 Q704 Q705 Q706,14,Encontrado,,6,1,0,C82045,expand,False,300452,18,0.0413,0.7434,https://www.lcsc.com/product-detail/mosfets_onsemi-bss138lt1g_C82045.html
